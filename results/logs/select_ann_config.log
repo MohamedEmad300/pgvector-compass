@@ -1,0 +1,22 @@
+﻿
+  strategy                                                          config_id  success  median_latency_ms  mean_latency_ms  mean_recall  invalid_plans   n
+  P1_exact                                                           P1_exact 1.000000           25.71365        27.944893     1.000000              0 288
+   P2_hnsw  P2_hnsw[ef_search=40,max_scan_tuples=40000,scan_mem_multiplier=2] 0.489583            3.32130        33.185438     0.635764              0 288
+   P2_hnsw P2_hnsw[ef_search=100,max_scan_tuples=20000,scan_mem_multiplier=2] 0.534722            3.55600        17.131177     0.644097              0 288
+   P2_hnsw P2_hnsw[ef_search=100,max_scan_tuples=40000,scan_mem_multiplier=2] 0.548611            3.65200        33.712483     0.648611              0 288
+   P2_hnsw P2_hnsw[ef_search=200,max_scan_tuples=40000,scan_mem_multiplier=2] 0.590278            3.97035        33.996305     0.659028              0 288
+   P2_hnsw P2_hnsw[ef_search=200,max_scan_tuples=20000,scan_mem_multiplier=2] 0.572917            4.39645        17.810387     0.654861              0 288
+   P2_hnsw  P2_hnsw[ef_search=40,max_scan_tuples=20000,scan_mem_multiplier=2] 0.475694            4.51205        16.869524     0.631250              0 288
+P3_ivfflat                              P3_ivfflat[probes=10,max_probes=1000] 0.218750            3.65585       161.519788     0.525000              0 288
+P3_ivfflat                               P3_ivfflat[probes=10,max_probes=500] 0.218750            3.69405       128.312460     0.512153              0 288
+P3_ivfflat                               P3_ivfflat[probes=10,max_probes=100] 0.218750            3.98190        35.511795     0.507639              0 288
+P3_ivfflat                               P3_ivfflat[probes=50,max_probes=500] 0.555556           15.73620       141.569722     0.656250              0 288
+P3_ivfflat                               P3_ivfflat[probes=50,max_probes=100] 0.555556           15.83085        44.084148     0.649306              0 288
+P3_ivfflat                              P3_ivfflat[probes=50,max_probes=1000] 0.555556           16.07265       177.895821     0.671181              0 288
+P3_ivfflat                             P3_ivfflat[probes=100,max_probes=1000] 0.628472           30.73195       197.959009     0.696528              0 288
+P3_ivfflat                              P3_ivfflat[probes=100,max_probes=100] 0.628472           30.97130        54.083079     0.664236              0 288
+P3_ivfflat                              P3_ivfflat[probes=100,max_probes=500] 0.628472           31.01830       156.760691     0.672917              0 288
+P3_ivfflat                              P3_ivfflat[probes=250,max_probes=500] 0.666667           77.45665       191.212660     0.677083              0 288
+P3_ivfflat                             P3_ivfflat[probes=250,max_probes=1000] 0.684028           77.69075       239.060924     0.760069              0 288
+
+FROZEN: {'P2_hnsw': 'P2_hnsw[ef_search=200,max_scan_tuples=40000,scan_mem_multiplier=2]', 'P3_ivfflat': 'P3_ivfflat[probes=250,max_probes=500]'}

@@ -1,0 +1,35 @@
+{
+  "rule": "(predeclared, see config/benchmark.yaml -> tuning):\n  1. For each config: success = fraction of tuning instances with valid plan and recall@10 >= target.\n  2. Eligible = configs with success >= best_success - success_slack.\n  3. Choose the eligible config with the lowest median of per-instance median latency.\nIf even the best config fails the recall target on some instances, that is reported, not hidden.",
+  "created": "2026-12-18T01:54:17+00:00",
+  "recall_target": 0.95,
+  "success_slack": 0.02,
+  "P2_hnsw": {
+    "config_id": "P2_hnsw[ef_search=200,max_scan_tuples=40000,scan_mem_multiplier=2]",
+    "params": {
+      "ef_search": 200,
+      "max_scan_tuples": 40000,
+      "scan_mem_multiplier": 2
+    },
+    "tuning_success": 0.5902777777777778,
+    "tuning_median_latency_ms": 3.97035,
+    "best_success_any_config": 0.5902777777777778,
+    "eligible_configs": [
+      "P2_hnsw[ef_search=200,max_scan_tuples=40000,scan_mem_multiplier=2]",
+      "P2_hnsw[ef_search=200,max_scan_tuples=20000,scan_mem_multiplier=2]"
+    ]
+  },
+  "P3_ivfflat": {
+    "config_id": "P3_ivfflat[probes=250,max_probes=500]",
+    "params": {
+      "probes": 250,
+      "max_probes": 500
+    },
+    "tuning_success": 0.6666666666666666,
+    "tuning_median_latency_ms": 77.45665,
+    "best_success_any_config": 0.6840277777777778,
+    "eligible_configs": [
+      "P3_ivfflat[probes=250,max_probes=500]",
+      "P3_ivfflat[probes=250,max_probes=1000]"
+    ]
+  }
+}

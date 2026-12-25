@@ -1,0 +1,15 @@
+﻿
+phase=tuning instances=288 strategies=['P1_exact', 'P2_hnsw[ef_search=40,max_scan_tuples=20000,scan_mem_multiplier=2]', 'P2_hnsw[ef_search=40,max_scan_tuples=40000,scan_mem_multiplier=2]', 'P2_hnsw[ef_search=100,max_scan_tuples=20000,scan_mem_multiplier=2]', 'P2_hnsw[ef_search=100,max_scan_tuples=40000,scan_mem_multiplier=2]', 'P2_hnsw[ef_search=200,max_scan_tuples=20000,scan_mem_multiplier=2]', 'P2_hnsw[ef_search=200,max_scan_tuples=40000,scan_mem_multiplier=2]', 'P3_ivfflat[probes=10,max_probes=100]', 'P3_ivfflat[probes=10,max_probes=500]', 'P3_ivfflat[probes=10,max_probes=1000]', 'P3_ivfflat[probes=50,max_probes=100]', 'P3_ivfflat[probes=50,max_probes=500]', 'P3_ivfflat[probes=50,max_probes=1000]', 'P3_ivfflat[probes=100,max_probes=100]', 'P3_ivfflat[probes=100,max_probes=500]', 'P3_ivfflat[probes=100,max_probes=1000]', 'P3_ivfflat[probes=250,max_probes=500]', 'P3_ivfflat[probes=250,max_probes=1000]'] reps=2 already_done=0
+  25/288  elapsed 2.7 min  projected remaining 28.3 min
+  50/288  elapsed 5.2 min  projected remaining 24.8 min
+  75/288  elapsed 7.4 min  projected remaining 21.1 min
+  100/288  elapsed 9.2 min  projected remaining 17.3 min
+  125/288  elapsed 10.3 min  projected remaining 13.4 min
+  150/288  elapsed 13.5 min  projected remaining 12.4 min
+  175/288  elapsed 15.9 min  projected remaining 10.2 min
+  200/288  elapsed 18.1 min  projected remaining 8.0 min
+  225/288  elapsed 20.3 min  projected remaining 5.7 min
+  250/288  elapsed 23.3 min  projected remaining 3.5 min
+  275/288  elapsed 24.7 min  projected remaining 1.2 min
+  288/288  elapsed 25.7 min  projected remaining 0.0 min
+done: 288 instances measured in 25.7 min

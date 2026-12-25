@@ -1,0 +1,37 @@
+Reading dataset ...
+Clustering ...
+  k-means k=1000: 7.5s, cluster sizes min/median/max = 309/925/3633
+  k-means k=256: 4.7s, cluster sizes min/median/max = 1574/3745/9889
+Building workload ...
+  7200 instances; selectivity deviation by family/target:
+        family  target_sel      mean       min       max
+anticorrelated       0.001  1.824600 -0.185000  2.633000
+anticorrelated       0.005  0.002405 -0.273400  0.312800
+anticorrelated       0.010  0.002519 -0.135000  0.178100
+anticorrelated       0.020 -0.001589 -0.070900  0.066250
+anticorrelated       0.050  0.000015 -0.023900  0.025440
+anticorrelated       0.100  0.000178 -0.007690  0.008080
+anticorrelated       0.250 -0.000096 -0.004712  0.002456
+anticorrelated       0.500 -0.000011 -0.003578  0.003338
+    correlated       0.001  0.110767 -0.478000  1.895000
+    correlated       0.005  0.004145 -0.286000  0.268000
+    correlated       0.010  0.001199 -0.100700  0.130700
+    correlated       0.020  0.000216 -0.046400  0.059750
+    correlated       0.050  0.000630 -0.026920  0.019720
+    correlated       0.100 -0.000013 -0.008070  0.009370
+    correlated       0.250 -0.000059 -0.004240  0.003592
+    correlated       0.500  0.000011 -0.003338  0.003578
+        random       0.001 -0.052000 -0.052000 -0.052000
+        random       0.005 -0.006200 -0.006200 -0.006200
+        random       0.010 -0.001100 -0.001100 -0.001100
+        random       0.020 -0.011200 -0.011200 -0.011200
+        random       0.050 -0.007800 -0.007800 -0.007800
+        random       0.100 -0.009490 -0.009490 -0.009490
+        random       0.250 -0.003000 -0.003000 -0.003000
+        random       0.500 -0.001694 -0.001694 -0.001694
+COPY into items_exact ...
+  2.6s
+  cloned items_hnsw in 3.7s
+  cloned items_ivf in 3.0s
+  cloned items_default in 3.0s
+Row counts: {'items_exact': 1000000, 'items_hnsw': 1000000, 'items_ivf': 1000000, 'items_default': 1000000}

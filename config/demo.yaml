@@ -1,0 +1,4 @@
+n_demo_queries: 5           # taken from the held-out TEST partition
+default_selectivity: 0.01
+default_family: correlated
+live_repetitions: 3

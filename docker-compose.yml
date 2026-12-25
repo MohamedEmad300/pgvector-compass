@@ -1,0 +1,40 @@
+﻿# PostgreSQL 17 + pgvector 0.8.1.
+# The named volume lives inside Docker Desktop's data disk, which is on D:\Docker\wsl\disk.
+# Do NOT bind-mount PGDATA to a Windows path: I/O across the 9P boundary is very slow.
+services:
+  db:
+    image: pgvector/pgvector:0.8.1-pg17
+    container_name: fvs-postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: vectors
+    ports:
+      - "5433:5432"
+    # Parallel HNSW builds allocate maintenance_work_mem in /dev/shm (Docker default: 64 MB).
+    shm_size: 4gb
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    command: >
+      postgres
+      -c shared_buffers=3GB
+      -c effective_cache_size=6GB
+      -c maintenance_work_mem=1GB
+      -c max_worker_processes=16
+      -c max_parallel_workers=12
+      -c max_parallel_maintenance_workers=7
+      -c max_parallel_workers_per_gather=4
+      -c work_mem=64MB
+      -c jit=off
+      -c random_page_cost=1.1
+      -c max_wal_size=8GB
+      -c checkpoint_timeout=30min
+      -c track_io_timing=on
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d vectors"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  pgdata:

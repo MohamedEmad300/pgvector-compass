@@ -1,0 +1,9 @@
+﻿
+feature dataset: 7200 instances (5.2s)
+label distribution by split:
+ label  P1_exact  P2_hnsw  P3_ivfflat
+split                               
+test        743      689           8
+train      3044     2688          28
+selected params: {'max_depth': 4, 'min_samples_leaf': 1, 'class_weight': None}
+train accuracy: 0.9491319444444445

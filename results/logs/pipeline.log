@@ -1,0 +1,202 @@
+﻿
+==== main ====
+phase=main instances=7200 strategies=['P1_exact', 'P2_hnsw[ef_search=200,max_scan_tuples=40000,scan_mem_multiplier=2]', 'P3_ivfflat[probes=250,max_probes=500]'] reps=5 already_done=16260
+  5445/7200  elapsed 0.5 min  projected remaining 33.1 min
+  5470/7200  elapsed 1.2 min  projected remaining 40.5 min
+  5495/7200  elapsed 1.6 min  projected remaining 36.7 min
+  5520/7200  elapsed 2.6 min  projected remaining 43.8 min
+  5545/7200  elapsed 3.2 min  projected remaining 42.6 min
+  5570/7200  elapsed 3.9 min  projected remaining 42.1 min
+  5595/7200  elapsed 4.5 min  projected remaining 41.3 min
+  5620/7200  elapsed 5.2 min  projected remaining 40.8 min
+  5645/7200  elapsed 5.7 min  projected remaining 39.2 min
+  5670/7200  elapsed 6.3 min  projected remaining 38.4 min
+  5695/7200  elapsed 6.9 min  projected remaining 37.7 min
+  5720/7200  elapsed 7.5 min  projected remaining 37.1 min
+  5745/7200  elapsed 8.2 min  projected remaining 36.7 min
+  5770/7200  elapsed 8.9 min  projected remaining 36.2 min
+  5795/7200  elapsed 9.6 min  projected remaining 35.9 min
+  5820/7200  elapsed 10.1 min  projected remaining 34.8 min
+  5845/7200  elapsed 10.9 min  projected remaining 34.7 min
+  5870/7200  elapsed 11.6 min  projected remaining 34.2 min
+  5895/7200  elapsed 12.1 min  projected remaining 33.3 min
+  5920/7200  elapsed 12.7 min  projected remaining 32.6 min
+  5945/7200  elapsed 13.2 min  projected remaining 31.6 min
+  5970/7200  elapsed 13.8 min  projected remaining 30.9 min
+  5995/7200  elapsed 14.4 min  projected remaining 30.2 min
+  6020/7200  elapsed 15.0 min  projected remaining 29.4 min
+  6045/7200  elapsed 15.5 min  projected remaining 28.7 min
+  6070/7200  elapsed 16.2 min  projected remaining 28.2 min
+  6095/7200  elapsed 16.9 min  projected remaining 27.7 min
+  6120/7200  elapsed 17.6 min  projected remaining 27.1 min
+  6145/7200  elapsed 18.2 min  projected remaining 26.5 min
+  6170/7200  elapsed 19.1 min  projected remaining 26.3 min
+  6195/7200  elapsed 19.7 min  projected remaining 25.6 min
+  6220/7200  elapsed 20.5 min  projected remaining 25.1 min
+  6245/7200  elapsed 21.1 min  projected remaining 24.5 min
+  6270/7200  elapsed 21.8 min  projected remaining 23.9 min
+  6295/7200  elapsed 22.3 min  projected remaining 23.1 min
+  6320/7200  elapsed 23.0 min  projected remaining 22.5 min
+  6345/7200  elapsed 23.6 min  projected remaining 21.8 min
+  6370/7200  elapsed 24.2 min  projected remaining 21.2 min
+  6395/7200  elapsed 24.9 min  projected remaining 20.5 min
+  6420/7200  elapsed 25.3 min  projected remaining 19.7 min
+  6445/7200  elapsed 25.9 min  projected remaining 19.0 min
+  6470/7200  elapsed 26.6 min  projected remaining 18.5 min
+  6495/7200  elapsed 27.1 min  projected remaining 17.8 min
+  6520/7200  elapsed 27.6 min  projected remaining 17.1 min
+  6545/7200  elapsed 28.1 min  projected remaining 16.4 min
+  6570/7200  elapsed 28.7 min  projected remaining 15.7 min
+  6595/7200  elapsed 29.3 min  projected remaining 15.1 min
+  6620/7200  elapsed 30.0 min  projected remaining 14.5 min
+  6645/7200  elapsed 30.7 min  projected remaining 13.9 min
+  6670/7200  elapsed 31.3 min  projected remaining 13.3 min
+  6695/7200  elapsed 31.8 min  projected remaining 12.6 min
+  6720/7200  elapsed 32.4 min  projected remaining 11.9 min
+  6745/7200  elapsed 33.1 min  projected remaining 11.4 min
+  6770/7200  elapsed 33.8 min  projected remaining 10.8 min
+  6795/7200  elapsed 34.4 min  projected remaining 10.1 min
+  6820/7200  elapsed 35.0 min  projected remaining 9.5 min
+  6845/7200  elapsed 35.7 min  projected remaining 8.9 min
+  6870/7200  elapsed 36.3 min  projected remaining 8.3 min
+  6895/7200  elapsed 36.9 min  projected remaining 7.6 min
+  6920/7200  elapsed 37.6 min  projected remaining 7.0 min
+  6945/7200  elapsed 38.2 min  projected remaining 6.4 min
+  6970/7200  elapsed 38.7 min  projected remaining 5.7 min
+  6995/7200  elapsed 39.4 min  projected remaining 5.1 min
+  7020/7200  elapsed 40.0 min  projected remaining 4.5 min
+  7045/7200  elapsed 40.6 min  projected remaining 3.9 min
+  7070/7200  elapsed 41.2 min  projected remaining 3.2 min
+  7095/7200  elapsed 41.8 min  projected remaining 2.6 min
+  7120/7200  elapsed 42.2 min  projected remaining 2.0 min
+  7145/7200  elapsed 42.8 min  projected remaining 1.4 min
+  7170/7200  elapsed 43.4 min  projected remaining 0.7 min
+  7195/7200  elapsed 44.0 min  projected remaining 0.1 min
+  7200/7200  elapsed 44.2 min  projected remaining 0.0 min
+done: 1780 instances measured in 44.2 min
+
+==== defaults ====
+phase=defaults instances=1440 strategies=['D0_default', 'D1_default_iter'] reps=5 already_done=0
+  25/1440  elapsed 0.5 min  projected remaining 28.0 min
+  50/1440  elapsed 0.9 min  projected remaining 24.8 min
+  75/1440  elapsed 1.2 min  projected remaining 21.6 min
+  100/1440  elapsed 1.6 min  projected remaining 21.5 min
+  125/1440  elapsed 1.9 min  projected remaining 20.1 min
+  150/1440  elapsed 2.3 min  projected remaining 20.2 min
+  175/1440  elapsed 2.8 min  projected remaining 20.0 min
+  200/1440  elapsed 3.1 min  projected remaining 18.9 min
+  225/1440  elapsed 3.4 min  projected remaining 18.4 min
+  250/1440  elapsed 3.8 min  projected remaining 18.3 min
+  275/1440  elapsed 4.4 min  projected remaining 18.5 min
+  300/1440  elapsed 4.8 min  projected remaining 18.4 min
+  325/1440  elapsed 5.2 min  projected remaining 17.9 min
+  350/1440  elapsed 5.5 min  projected remaining 17.3 min
+  375/1440  elapsed 6.0 min  projected remaining 17.1 min
+  400/1440  elapsed 6.4 min  projected remaining 16.5 min
+  425/1440  elapsed 6.7 min  projected remaining 16.1 min
+  450/1440  elapsed 7.0 min  projected remaining 15.4 min
+  475/1440  elapsed 7.5 min  projected remaining 15.3 min
+  500/1440  elapsed 8.0 min  projected remaining 15.0 min
+  525/1440  elapsed 8.4 min  projected remaining 14.7 min
+  550/1440  elapsed 8.6 min  projected remaining 13.9 min
+  575/1440  elapsed 8.9 min  projected remaining 13.4 min
+  600/1440  elapsed 9.4 min  projected remaining 13.1 min
+  625/1440  elapsed 9.6 min  projected remaining 12.5 min
+  650/1440  elapsed 10.0 min  projected remaining 12.2 min
+  675/1440  elapsed 10.4 min  projected remaining 11.7 min
+  700/1440  elapsed 10.6 min  projected remaining 11.3 min
+  725/1440  elapsed 11.0 min  projected remaining 10.8 min
+  750/1440  elapsed 11.2 min  projected remaining 10.3 min
+  775/1440  elapsed 11.7 min  projected remaining 10.0 min
+  800/1440  elapsed 11.9 min  projected remaining 9.5 min
+  825/1440  elapsed 12.1 min  projected remaining 9.1 min
+  850/1440  elapsed 12.5 min  projected remaining 8.7 min
+  875/1440  elapsed 13.0 min  projected remaining 8.4 min
+  900/1440  elapsed 13.5 min  projected remaining 8.1 min
+  925/1440  elapsed 13.8 min  projected remaining 7.7 min
+  950/1440  elapsed 14.2 min  projected remaining 7.3 min
+  975/1440  elapsed 14.5 min  projected remaining 6.9 min
+  1000/1440  elapsed 14.8 min  projected remaining 6.5 min
+  1025/1440  elapsed 15.2 min  projected remaining 6.1 min
+  1050/1440  elapsed 15.5 min  projected remaining 5.8 min
+  1075/1440  elapsed 15.8 min  projected remaining 5.4 min
+  1100/1440  elapsed 16.2 min  projected remaining 5.0 min
+  1125/1440  elapsed 16.5 min  projected remaining 4.6 min
+  1150/1440  elapsed 16.9 min  projected remaining 4.3 min
+  1175/1440  elapsed 17.1 min  projected remaining 3.9 min
+  1200/1440  elapsed 17.6 min  projected remaining 3.5 min
+  1225/1440  elapsed 18.0 min  projected remaining 3.2 min
+  1250/1440  elapsed 18.4 min  projected remaining 2.8 min
+  1275/1440  elapsed 18.7 min  projected remaining 2.4 min
+  1300/1440  elapsed 19.0 min  projected remaining 2.0 min
+  1325/1440  elapsed 19.4 min  projected remaining 1.7 min
+  1350/1440  elapsed 19.7 min  projected remaining 1.3 min
+  1375/1440  elapsed 20.1 min  projected remaining 1.0 min
+  1400/1440  elapsed 20.3 min  projected remaining 0.6 min
+  1425/1440  elapsed 20.6 min  projected remaining 0.2 min
+  1440/1440  elapsed 20.8 min  projected remaining 0.0 min
+done: 1440 instances measured in 20.8 min
+
+==== validate_ground_truth ====
+{'n': 100, 'filter_rows_match': 1.0, 'n_returned_ok': 1.0, 'no_duplicates': 1.0, 'rows_satisfy_filter': 1.0, 'sorted': 1.0, 'distances_match': 1.0, 'ids_identical': 0.99, 'ties_at_kth': 0.05, 'hard_failures': 0, 'unexplained_id_mismatch': 0}
+
+==== summary_main ====
+
+=== med_ms ===
+target_sel                                                                           0.001    0.005    0.010    0.020    0.050    0.100    0.250    0.500
+config_id                                                          family                                                                                
+P1_exact                                                           anticorrelated    1.066    3.539    7.334   15.071   32.422   45.824   76.306   39.751
+                                                                   correlated        0.906    3.928    8.898   17.774   36.264   50.750   79.465   39.857
+                                                                   random            0.907    3.655    8.366   17.605   37.902   58.621   31.940   34.737
+P2_hnsw[ef_search=200,max_scan_tuples=40000,scan_mem_multiplier=2] anticorrelated   87.659   87.505   87.913   88.245   88.134   87.899   88.739   88.860
+                                                                   correlated        2.521    2.233    2.238    2.263    2.293    2.403    2.619    2.971
+                                                                   random           53.236   19.992   11.444    6.270    2.635    2.238    2.246    2.191
+P3_ivfflat[probes=250,max_probes=500]                              anticorrelated  457.485  464.085  472.713  464.491  463.983  438.458  431.695  270.409
+                                                                   correlated       66.205   65.031   65.822   64.856   64.645   65.103   65.435   66.620
+                                                                   random           74.197   67.564   66.626   65.947   64.840   65.657   63.657   64.209
+
+=== ok ===
+target_sel                                                                         0.001  0.005  0.010  0.020  0.050  0.100  0.250  0.500
+config_id                                                          family                                                                
+P1_exact                                                           anticorrelated  1.000  1.000  1.000   1.00  1.000  1.000  1.000  1.000
+                                                                   correlated      1.000  1.000  1.000   1.00  1.000  1.000  1.000  1.000
+                                                                   random          1.000  1.000  1.000   1.00  1.000  1.000  1.000  1.000
+P2_hnsw[ef_search=200,max_scan_tuples=40000,scan_mem_multiplier=2] anticorrelated  0.000  0.000  0.000   0.00  0.000  0.000  0.000  0.000
+                                                                   correlated      0.920  0.970  0.960   0.96  0.953  0.953  0.953  0.953
+                                                                   random          0.797  0.953  0.927   0.86  0.827  0.807  0.907  0.957
+P3_ivfflat[probes=250,max_probes=500]                              anticorrelated  0.000  0.000  0.000   0.00  0.000  0.000  0.000  0.000
+                                                                   correlated      1.000  1.000  1.000   1.00  1.000  1.000  1.000  1.000
+                                                                   random          0.987  1.000  1.000   1.00  1.000  1.000  1.000  1.000
+
+invalid plans: 0  inconsistent repetitions: 41
+
+==== train_selector ====
+feature dataset: 7200 instances (5.2s)
+label distribution by split:
+ label  P1_exact  P2_hnsw  P3_ivfflat
+split                               
+test        743      689           8
+train      3044     2688          28
+selected params: {'max_depth': 4, 'min_samples_leaf': 1, 'class_weight': None}
+train accuracy: 0.9491319444444445
+
+==== evaluate_selector ====
+Traceback (most recent call last):
+  File "D:\Advanced Database project\scripts\evaluate_selector.py", line 202, in <module>
+    main()
+  File "D:\Advanced Database project\scripts\evaluate_selector.py", line 89, in main
+    add(f"always_{s}", [s] * len(test))
+TypeError: main.<locals>.add() missing 1 required positional argument: 'overhead'
+powershell : evaluate_selector failed (exit 1)
+At line:1 char:495
++ ... reboot.log; powershell -ExecutionPolicy Bypass -File .\run_pipeline.p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (evaluate_selector failed (exit 1):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+At D:\Advanced Database project\run_pipeline.ps1:19 char:24
++     if ($code -ne 0) { throw "$name failed (exit $code)" }
++                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (evaluate_selector failed (exit 1):String) [], RuntimeException
+    + FullyQualifiedErrorId : evaluate_selector failed (exit 1)
+ 

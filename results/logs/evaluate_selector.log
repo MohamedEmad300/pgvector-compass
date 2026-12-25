@@ -1,0 +1,12 @@
+﻿                           method  success_rate  e2e_mean_ms  e2e_median_ms  e2e_p95_ms  regret_mean_ms  overhead_mean_ms
+                       D0_default      0.147917     1.409531       1.011400    3.793215      -10.802806          0.000000
+                  D1_default_iter      0.147917   140.216255       1.282750  608.057090      128.003918          0.000000
+                  always_P1_exact      1.000000    27.535015      23.475400   76.873590       15.322677          0.000000
+                   always_P2_hnsw      0.620139    35.072502       4.829300   95.574535       22.860164          0.000000
+                always_P3_ivfflat      0.664583   183.678237      76.365650  497.250725      171.465899          0.000000
+            selectivity_threshold      1.000000    27.554404      23.492400   76.896910       15.342066          0.019389
+selectivity_correlation_heuristic      0.971528    11.358706       3.129125   47.357553       -0.853631          0.019389
+                    decision_tree      0.971528    11.285105       2.854850   47.358653       -0.927233          0.020545
+                           oracle      1.000000    12.212338       2.909000   48.577485        0.000000          0.000000
+
+ablation: {'selectivity_only': (0.79, 22.26), 'selectivity+correlation': (0.972, 11.29), 'selectivity+correlation+family': (0.972, 11.29)}

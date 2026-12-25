@@ -1,0 +1,68 @@
+# Frozen experiment configuration. Change only before the main benchmark, and record why.
+seed: 20261217
+
+dataset:
+  name: SIFT1M
+  file: sift-128-euclidean.hdf5
+  url: http://ann-benchmarks.com/sift-128-euclidean.hdf5
+  metric: l2
+  dim: 128
+
+queries:
+  n_queries: 300            # drawn deterministically from the 10k SIFT test vectors
+  train_fraction: 0.8       # split by query id; all instances of one query stay together
+  # Subset of TRAINING queries used for ANN parameter tuning. Reduced 24 -> 12 after the first
+  # tuning pass measured ~36 s/instance (IVFFlat iterative scans on anti-correlated filters reach
+  # max_probes); all families and selectivities are still covered. (2026-12-18)
+  tuning_queries: 12
+
+workload:
+  selectivities: [0.001, 0.005, 0.01, 0.02, 0.05, 0.1, 0.25, 0.5]
+  # anticorrelated added so the correlation ratio spans <1, ~1 and >1 (review fix #2)
+  families: [random, correlated, anticorrelated]
+  k: 10
+  recall_target: 0.95
+
+clustering:
+  # Partition used to BUILD correlated / anti-correlated filters
+  filter_clusters: 1000
+  filter_seed: 42
+  # Independent partition used to define a query's local NEIGHBOURHOOD (review fix #1)
+  cell_clusters: 256
+  cell_seed: 7
+  neighbourhood_cells: 4
+  kmeans_batch_size: 10000
+
+indexes:
+  hnsw: {m: 16, ef_construction: 64}
+  ivfflat: {lists: 1000}     # ~ rows / 1000 for 1M rows
+
+tuning:
+  repetitions: 2             # reduced from 3 for the same reason (plus the EXPLAIN ANALYZE warm-up)
+  hnsw_grid:
+    ef_search: [40, 100, 200]
+    max_scan_tuples: [20000, 40000]
+    scan_mem_multiplier: 2
+  ivfflat_grid:
+    probes: [10, 50, 100, 250]
+    max_probes: [100, 500, 1000]   # combinations with max_probes < probes are skipped
+  # Configs whose recall-success rate is within this slack of the best are eligible;
+  # among them the lowest median latency wins.
+  success_slack: 0.02
+
+benchmark:
+  warmup_runs: 1             # the warm-up is EXPLAIN (ANALYZE, BUFFERS) and validates the plan
+  repetitions: 5
+  cache_policy: warm
+
+labels:
+  tie_tolerance: 0.05        # strategies within 5% of the fastest eligible are tied
+  tie_preference: [P1_exact, P2_hnsw, P3_ivfflat]
+
+selector:
+  features: [log_est_sel, log_local_rate, log2_corr_ratio]
+  cv_folds: 5
+  grid:
+    max_depth: [2, 3, 4]
+    min_samples_leaf: [1, 5, 20]
+    class_weight: [null, balanced]

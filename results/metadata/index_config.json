@@ -1,0 +1,119 @@
+{
+  "indexes": {
+    "items_exact_pkey": {
+      "table": "items_exact",
+      "sql": "ALTER TABLE items_exact ADD CONSTRAINT items_exact_pkey PRIMARY KEY (id)",
+      "build_seconds": 0.16,
+      "size_bytes": 22487040,
+      "built": "2026-12-17T22:00:38+00:00"
+    },
+    "items_hnsw_pkey": {
+      "table": "items_hnsw",
+      "sql": "ALTER TABLE items_hnsw ADD CONSTRAINT items_hnsw_pkey PRIMARY KEY (id)",
+      "build_seconds": 0.15,
+      "size_bytes": 22487040,
+      "built": "2026-12-17T22:00:38+00:00"
+    },
+    "items_ivf_pkey": {
+      "table": "items_ivf",
+      "sql": "ALTER TABLE items_ivf ADD CONSTRAINT items_ivf_pkey PRIMARY KEY (id)",
+      "build_seconds": 0.11,
+      "size_bytes": 22487040,
+      "built": "2026-12-17T22:00:38+00:00"
+    },
+    "items_default_pkey": {
+      "table": "items_default",
+      "sql": "ALTER TABLE items_default ADD CONSTRAINT items_default_pkey PRIMARY KEY (id)",
+      "build_seconds": 0.13,
+      "size_bytes": 22487040,
+      "built": "2026-12-17T22:00:38+00:00"
+    },
+    "items_exact_r_btree": {
+      "table": "items_exact",
+      "sql": "CREATE INDEX items_exact_r_btree ON items_exact (r)",
+      "build_seconds": 0.17,
+      "size_bytes": 22487040,
+      "built": "2026-12-17T22:00:38+00:00"
+    },
+    "items_exact_cluster_btree": {
+      "table": "items_exact",
+      "sql": "CREATE INDEX items_exact_cluster_btree ON items_exact (cluster_id)",
+      "build_seconds": 0.14,
+      "size_bytes": 7266304,
+      "built": "2026-12-17T22:00:38+00:00"
+    },
+    "items_default_r_btree": {
+      "table": "items_default",
+      "sql": "CREATE INDEX items_default_r_btree ON items_default (r)",
+      "build_seconds": 0.16,
+      "size_bytes": 22487040,
+      "built": "2026-12-17T22:00:38+00:00"
+    },
+    "items_default_cluster_btree": {
+      "table": "items_default",
+      "sql": "CREATE INDEX items_default_cluster_btree ON items_default (cluster_id)",
+      "build_seconds": 0.17,
+      "size_bytes": 7266304,
+      "built": "2026-12-17T22:00:39+00:00"
+    },
+    "items_ivf_embedding_ivf": {
+      "table": "items_ivf",
+      "sql": "CREATE INDEX items_ivf_embedding_ivf ON items_ivf USING ivfflat (embedding vector_l2_ops) WITH (lists = 1000)",
+      "build_seconds": 11.79,
+      "size_bytes": 550559744,
+      "built": "2026-12-17T22:00:50+00:00"
+    },
+    "items_default_embedding_ivf": {
+      "table": "items_default",
+      "sql": "CREATE INDEX items_default_embedding_ivf ON items_default USING ivfflat (embedding vector_l2_ops) WITH (lists = 1000)",
+      "build_seconds": 11.86,
+      "size_bytes": 550379520,
+      "built": "2026-12-17T22:01:02+00:00"
+    },
+    "items_hnsw_embedding_hnsw": {
+      "table": "items_hnsw",
+      "sql": "CREATE INDEX items_hnsw_embedding_hnsw ON items_hnsw USING hnsw (embedding vector_l2_ops) WITH (m = 16, ef_construction = 64)",
+      "build_seconds": 55.19,
+      "size_bytes": 820142080,
+      "built": "2026-12-17T22:01:57+00:00"
+    },
+    "items_default_embedding_hnsw": {
+      "table": "items_default",
+      "sql": "CREATE INDEX items_default_embedding_hnsw ON items_default USING hnsw (embedding vector_l2_ops) WITH (m = 16, ef_construction = 64)",
+      "build_seconds": 55.28,
+      "size_bytes": 820240384,
+      "built": "2026-12-17T22:02:53+00:00"
+    }
+  },
+  "tables": {
+    "items_exact": {
+      "heap_bytes": 585146368,
+      "total_bytes": 637583360
+    },
+    "items_hnsw": {
+      "heap_bytes": 585146368,
+      "total_bytes": 1427972096
+    },
+    "items_ivf": {
+      "heap_bytes": 585146368,
+      "total_bytes": 1158389760
+    },
+    "items_default": {
+      "heap_bytes": 585146368,
+      "total_bytes": 2008203264
+    }
+  },
+  "hnsw": {
+    "m": 16,
+    "ef_construction": 64
+  },
+  "ivfflat": {
+    "lists": 1000
+  },
+  "build_settings": {
+    "maintenance_work_mem": "3GB",
+    "max_parallel_maintenance_workers": "7",
+    "shared_buffers": "5GB"
+  },
+  "analyzed": "2026-12-17T22:02:54+00:00"
+}

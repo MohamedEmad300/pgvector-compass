@@ -1,0 +1,2 @@
+﻿
+{'n': 100, 'filter_rows_match': 1.0, 'n_returned_ok': 1.0, 'no_duplicates': 1.0, 'rows_satisfy_filter': 1.0, 'sorted': 1.0, 'distances_match': 1.0, 'ids_identical': 0.99, 'ties_at_kth': 0.05, 'hard_failures': 0, 'unexplained_id_mismatch': 0}

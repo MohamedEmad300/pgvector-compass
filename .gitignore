@@ -1,0 +1,16 @@
+# environments and caches
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+.claude/
+
+# SIFT1M download (~500 MB) - fetch with the curl command in README.md
+data/raw/
+
+# Kept on purpose (the evidence behind results.md):
+#   data/processed/        attributes, instances, feature dataset (~10 MB)
+#   results/raw/           every run and timed repetition (~23 MB)
+#   results/logs/          pipeline logs
+#   artifacts/models/      the trained selector used in evaluation and the demo

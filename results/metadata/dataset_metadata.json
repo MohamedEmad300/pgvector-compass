@@ -1,0 +1,11 @@
+{
+  "name": "SIFT1M",
+  "source": "http://ann-benchmarks.com/sift-128-euclidean.hdf5",
+  "file": "sift-128-euclidean.hdf5",
+  "sha256": "dd6f0a6ed6b7ebb8934680f861a33ed01ff33991eaee4fd60914d854a0ca5984",
+  "n_base": 1000000,
+  "n_test_vectors": 10000,
+  "dim": 128,
+  "metric": "euclidean (l2, pgvector <->, vector_l2_ops)",
+  "created": "2026-12-17T22:08:14+00:00"
+}

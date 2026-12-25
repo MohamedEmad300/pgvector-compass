@@ -1,0 +1,52 @@
+{
+  "model": "sklearn.tree.DecisionTreeClassifier",
+  "params": {
+    "max_depth": 4,
+    "min_samples_leaf": 1,
+    "class_weight": null
+  },
+  "random_state": 20261217,
+  "features": [
+    "log_est_sel",
+    "log_local_rate",
+    "log2_corr_ratio"
+  ],
+  "classes": [
+    "P1_exact",
+    "P2_hnsw",
+    "P3_ivfflat"
+  ],
+  "depth": 4,
+  "n_leaves": 10,
+  "feature_importances": {
+    "log_est_sel": 0.11157128634758859,
+    "log_local_rate": 0.884585846393324,
+    "log2_corr_ratio": 0.003842867259087385
+  },
+  "training_split": {
+    "n_instances": 5760,
+    "n_queries": 240,
+    "label_counts": {
+      "P1_exact": 3044,
+      "P2_hnsw": 2688,
+      "P3_ivfflat": 28
+    }
+  },
+  "cv": {
+    "scheme": "GroupKFold(n_splits=5) by query_id, training partition only",
+    "selection_objective": "mean penalised latency (miss => + exact latency)",
+    "best_mean_penalised_ms": 12.830194427083333,
+    "best_mean_accuracy": 0.9487847222222221
+  },
+  "labels": {
+    "tie_tolerance": 0.05,
+    "tie_preference": [
+      "P1_exact",
+      "P2_hnsw",
+      "P3_ivfflat"
+    ],
+    "recall_target": 0.95
+  },
+  "artifact": "D:\\Advanced Database project\\artifacts\\models\\selector.joblib",
+  "created": "2026-12-18T09:58:32+00:00"
+}
