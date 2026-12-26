@@ -9,7 +9,7 @@ from the feasibility review (see [Design decisions](#design-decisions-and-review
 
 ---
 
-## Everything stays on D:
+## Everything stays away from the C drive (in my case its the D drive to avoid breaking the system at scale):
 
 | What | Where |
 |---|---|
