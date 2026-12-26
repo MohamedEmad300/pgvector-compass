@@ -51,6 +51,19 @@ Launch the dashboard:
 
 Tests: `.\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider tests` (DB tests auto-skip if the DB is down).
 
+### Database container
+
+Day-to-day control of the PostgreSQL container (start, prewarm, status, stop):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\db.ps1 up        # start Docker if needed + DB + warm cache
+powershell -ExecutionPolicy Bypass -File scripts\db.ps1 status    # versions, settings, row counts, size
+```
+
+After any Docker or host restart, run `scripts\db.ps1 prewarm` (or `up`) before measuring or demoing.
+The benchmark assumes a warm cache. [docs/DOCKER.md](docs/DOCKER.md) explains every setting in the Compose
+file, where the data lives, WSL2 memory and swap, and troubleshooting.
+
 ## Pipeline steps
 
 | Step | Command | Produces |
